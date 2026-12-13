@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+data/
+tmp/*
+!tmp/test/
+tmp/test/*
+!tmp/test/test_score.py
+.ruff_cache/
+*.sf2
+*.sf3
+*.log
+.env
